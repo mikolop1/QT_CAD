@@ -1,0 +1,37 @@
+# Qt/CMake build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+bin/
+*.o
+*.obj
+*.exe
+*.so
+*.dylib
+
+# Qt Creator / Qt
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+moc_* 
+ui_*.h
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Generated autotools
+autom4te.cache/
+
+# Autogen files
+Qt_CAD_autogen/
